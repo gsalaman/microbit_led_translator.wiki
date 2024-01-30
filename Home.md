@@ -1,4 +1,9 @@
+# 1/30 Microbit connector issues
+So, the kicad model I have for the microbit has a couple issues.  
 
+First, it only hooks up odd pins...meaning the top 2 rows of the connector array.  I'd definitely prefer we did just the top and bottom; so I'm gonna have to do some electrical tests and play with the layout.
+
+Second, the pin numbering isn't what I'd call intuitive....the "1" pin maps to ground (which is on the right of the connector), and goes right-to-left as pin numbers increase.  I read left-to-right rather than right-to-left...so I'm gonna want to invert those.
 
 # Notes from 1/29 meeting with Chris and Jeff:
 
