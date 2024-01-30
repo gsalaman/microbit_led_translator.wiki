@@ -5,6 +5,8 @@ First, it only hooks up odd pins...meaning the top 2 rows of the connector array
 
 Second, the pin numbering isn't what I'd call intuitive....the "1" pin maps to ground (which is on the right of the connector), and goes right-to-left as pin numbers increase.  I read left-to-right rather than right-to-left...so I'm gonna want to invert those.
 
+Hmmmm...but then I noticed it works if you plug the microbit in on the bottom (connector on the top).  So, tbd as to whether I'm gonna flip all those or not...but I'll probably do a new Repo for those Kicad libraries.
+
 # Notes from 1/29 meeting with Chris and Jeff:
 
 Got a first stab of the board layout.  Changes:
