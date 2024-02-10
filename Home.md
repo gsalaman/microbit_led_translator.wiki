@@ -1,6 +1,8 @@
 # 2/10 More Microbit connector "phun"
 So turns out the pads on the microbit are actually only active on the "front" (LED side) of the uBit.  So, I can't use top and bottom rows...I have to use the top two.  :(  Means when we get to soldering, we may want to clip off the bottom two rows to make it easier.
 
+Next snafu:  pins have multiple roles...so, for example, if you want to use P3, you have to turn off the LED.  See https://makecode.microbit.org/device/pins for details.
+
 
 # 1/30 Microbit connector issues
 So, the kicad model I have for the microbit has a couple issues.  
